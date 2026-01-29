@@ -1,0 +1,58 @@
+import { Project } from "@/types/project";
+
+export const projectsData: Project[] = [
+  {
+    id: "1",
+    title: "Ticketing Tool",
+    category: "Web App",
+    description: "Issue tracking system with RBAC, real-time updates, and DigitalOcean S3 integration.",
+    image: "/projects/ticketing.jpg",
+    technologies: ["Spring Boot", "GraphQL", "ReactJS", "JWT", "DigitalOcean S3"],
+    featured: true,
+  },
+  {
+    id: "2",
+    title: "Financial Services Platform",
+    category: "Backend",
+    description: "Core banking solution using Apache Fineract for microfinance and digital lending.",
+    image: "/projects/finance.jpg",
+    technologies: ["Apache Fineract", "WSO2 API Manager", "PostgreSQL"],
+    featured: true,
+  },
+  {
+    id: "3",
+    title: "HRMS Tool",
+    category: "Web App",
+    description: "Core HR modules for employee profiles, leave management, and payroll processing.",
+    image: "/projects/hrms.jpg",
+    technologies: ["ReactJS", "Redux-saga", "RESTful APIs", "Java"],
+    featured: true,
+  },
+  {
+    id: "4",
+    title: "RTP - Request To Pay",
+    category: "Backend",
+    description: "Microservice-based payment request system using SEPA XML and Kafka.",
+    image: "/projects/rtp.jpg",
+    technologies: ["Java 8", "Spring Boot", "Apache Kafka", "Docker", "Jenkins"],
+    featured: false,
+  },
+  {
+    id: "5",
+    title: "LMS Tool",
+    category: "Web App",
+    description: "Learning Management System modules for attendance efficiency and reporting.",
+    image: "/projects/lms.jpg",
+    technologies: ["Spring Boot", "React JS", "MySQL", "OAuth"],
+    featured: false,
+  },
+  {
+    id: "6",
+    title: "Yarra Tech Landing Website",
+    category: "Web App",
+    description: "SSR corporate website with scalable UI architecture and performance optimization.",
+    image: "/projects/yarra.jpg",
+    technologies: ["Astro", "TypeScript", "Node.js", "Docker"],
+    featured: true,
+  },
+];

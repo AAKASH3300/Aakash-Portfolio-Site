@@ -2,26 +2,59 @@
 @tailwind components;
 @tailwind utilities;
 
-:root {
-  --background: #ffffff;
-  --foreground: #171717;
-}
-
-@media (prefers-color-scheme: dark) {
+@layer base {
   :root {
-    --background: #0a0a0a;
-    --foreground: #ededed;
+    --background: #ffffff;
+    --foreground: #022c22;
+    /* Deep Forest Green */
+
+    --primary: #059669;
+    /* Emerald 600 */
+    --secondary: #d1fae5;
+    /* Emerald 100 */
+    --accent: #65a30d;
+    /* Lime 600 */
+    --surface: #f0fdf4;
+    /* Emerald 50 */
+  }
+
+  .dark {
+    --background: #0a0e0f;
+    /* Very Dark Green/Black */
+    --foreground: #ecfdf5;
+    /* Pale Mint */
+
+    --primary: #10b981;
+    /* Emerald 500 */
+    --secondary: #064e3b;
+    /* Emerald 900 */
+    --accent: #84cc16;
+    /* Lime 500 */
+    --surface: #112222;
+    /* Dark Green Surface */
   }
 }
 
 body {
+  background-color: var(--background);
   color: var(--foreground);
-  background: var(--background);
-  font-family: Arial, Helvetica, sans-serif;
 }
 
 @layer utilities {
-  .text-balance {
-    text-wrap: balance;
+  .bg-grid-pattern {
+    background-size: 40px 40px;
+    background-image: linear-gradient(to right, rgba(255, 255, 255, 0.05) 1px, transparent 1px),
+      linear-gradient(to bottom, rgba(255, 255, 255, 0.05) 1px, transparent 1px);
+  }
+
+  .dark .bg-grid-pattern {
+    background-image: linear-gradient(to right, rgba(255, 255, 255, 0.05) 1px, transparent 1px),
+      linear-gradient(to bottom, rgba(255, 255, 255, 0.05) 1px, transparent 1px);
+  }
+
+  .bg-grid-pattern-light {
+    background-size: 40px 40px;
+    background-image: linear-gradient(to right, rgba(0, 0, 0, 0.05) 1px, transparent 1px),
+      linear-gradient(to bottom, rgba(0, 0, 0, 0.05) 1px, transparent 1px);
   }
 }
